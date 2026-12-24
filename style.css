@@ -36,6 +36,7 @@ th{background:#f5f7fb;color:var(--navy);white-space:nowrap}
 .note{background:#fffbea;border:1px solid #f3e3a1;border-radius:12px;padding:14px 18px;font-size:15px}
 footer{border-top:1px solid var(--line);background:#fff;color:var(--muted);font-size:14px;padding:26px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer .biz{flex-basis:100%;margin:0 0 6px}
 @media(max-width:640px){
   .hero .wrap{flex-direction:column;text-align:center;gap:22px}
   .hero h1{font-size:30px}
