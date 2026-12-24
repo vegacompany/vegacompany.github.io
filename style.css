@@ -41,5 +41,20 @@ footer .biz{flex-basis:100%;margin:0 0 6px}
   .hero .wrap{flex-direction:column;text-align:center;gap:22px}
   .hero h1{font-size:30px}
   .doc{padding:24px 20px}
-  header.top nav{gap:12px;font-size:14px}
+  header.top .wrap{height:auto;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;gap:8px 12px}
+  header.top nav{margin-left:0;flex-basis:100%;flex-wrap:wrap;gap:4px 14px;font-size:14px;white-space:nowrap}
+  .doc table{display:block;overflow-x:auto;font-size:14px}
+  .doc th,.doc td{padding:8px;min-width:84px}
 }
+[hidden]{display:none!important}
+.pay .btn{display:block;width:100%;max-width:420px;margin:12px 0;padding:13px 18px;border:0;border-radius:12px;background:var(--navy);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.pay .btn:disabled{opacity:.45;cursor:default}
+.pay .btn.line{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.pay .btn.kakao{background:#fee500;color:#191600}
+.pay .link{border:0;background:none;color:var(--blue);font:inherit;text-decoration:underline;cursor:pointer}
+.pay label{display:block;max-width:420px;margin:12px 0}
+.pay input:not([type=checkbox]){display:block;width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;font:inherit}
+.pay .agree{display:flex;gap:10px;align-items:flex-start;max-width:none}
+.pay .agree input{margin-top:7px;flex:none}
+.pay .small{font-size:14px}
+.pay .bad{color:#c0392b}

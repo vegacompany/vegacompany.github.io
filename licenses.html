@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오픈소스 고지 — ReelStudio</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html"><img src="brand.png" alt="ReelStudio 홈"></a><b>ReelStudio</b>
+  <nav><a href="index.html">홈</a><a href="terms.html">이용약관</a><a href="refund.html">환불</a><a href="privacy.html">개인정보</a><a href="licenses.html">오픈소스</a></nav>
+</div></header>
+
+<main><div class="wrap"><article class="doc">
+<h1>오픈소스 고지</h1>
+<p class="date">ReelStudio 2.24.0 기준 · 마지막 수정: 2026년 12월 25일</p>
+
+<p>ReelStudio에는 다른 개발자가 공개한 오픈소스가 들어 있습니다. 각 부품에는 그 부품의 라이선스가 적용됩니다. 라이선스 전문은 앱이 설치된 폴더의 <b>THIRD-PARTY-NOTICES.txt</b>, <b>FONTS-LICENSES.txt</b>, <b>MEDIAPIPE-NOTICE.txt</b>, <b>LICENSES.chromium.html</b>에 있습니다. ReelStudio 자체는 오픈소스가 아닙니다.</p>
+
+<h3>1. 따로 실행되는 프로그램</h3>
+<p>앱이 고치지 않은 원본 실행파일을 별도 프로그램으로 실행합니다.</p>
+<table>
+  <tr><th>이름</th><th>하는 일</th><th>라이선스</th><th>소스</th></tr>
+  <tr><td>whisper.cpp (b5907)</td><td>말소리를 글로 받아쓰기</td><td>MIT</td><td><a href="https://github.com/ggml-org/whisper.cpp/tree/b5907">보기</a></td></tr>
+  <tr><td>OpenAI Whisper small 모델</td><td>받아쓰기에 쓰는 음성 인식 모델</td><td>MIT</td><td><a href="https://github.com/openai/whisper">보기</a></td></tr>
+  <tr><td>yt-dlp 2026.11.23 (Windows 실행파일)</td><td>인스타그램 주소로 예시 영상 받기</td><td>GPL v3 이상 (yt-dlp 자체 코드는 Unlicense)</td><td><a href="https://github.com/yt-dlp/yt-dlp/tree/2026.11.23">보기</a> · <a href="https://github.com/yt-dlp/yt-dlp/blob/2026.11.23/THIRD_PARTY_LICENSES.txt">포함된 부품</a></td></tr>
+  <tr><td>FFmpeg n9.1 (LGPL 빌드)</td><td>받은 영상의 화면과 소리를 한 파일로 합치기</td><td>LGPL v3</td><td><a href="https://github.com/FFmpeg/FFmpeg/tree/0cad0744d7b8346c4100412f72cf338f814862d9">보기</a> · <a href="https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/572b5a81cf03f3b5cee8763e21d8bac1201edf0b">빌드 방법</a></td></tr>
+</table>
+<p>이 실행파일들은 설치 폴더의 <code>resources/tools</code>에 있으며, 직접 만든 빌드로 바꿀 수 있습니다. 위 소스를 받을 수 없으면 아래 이메일로 요청해 주세요. FFmpeg과 yt-dlp 실행파일에 해당하는 소스 코드를, 해당 버전을 마지막으로 배포한 날부터 최소 3년 동안 제공합니다.</p>
+
+<h3>2. 앱 안에 들어 있는 부품</h3>
+<table>
+  <tr><th>이름</th><th>하는 일</th><th>라이선스</th><th>소스</th></tr>
+  <tr><td>Electron 45.4.1 (Chromium · Node.js 포함)</td><td>앱 창과 화면, 영상 재생 · 저장의 바탕</td><td>MIT, Chromium은 BSD 등 여러 라이선스</td><td><a href="https://github.com/electron/electron/tree/v45.4.1">보기</a></td></tr>
+  <tr><td>MediaPipe Tasks Vision 0.10.21과 모델 3개</td><td>얼굴 찾기, 사람과 배경 나누기</td><td>Apache 2.0</td><td><a href="https://github.com/google-ai-edge/mediapipe">보기</a></td></tr>
+  <tr><td>electron-updater 6.8.11과 부속 패키지</td><td>새 버전 자동 업데이트</td><td>MIT, ISC, BlueOak 1.0.0, Python 2.0</td><td><a href="https://github.com/electron-userland/electron-builder">보기</a></td></tr>
+  <tr><td>Simple Icons</td><td>브랜드 로고 그림</td><td>CC0 1.0 (로고는 각 회사의 상표)</td><td><a href="https://simpleicons.org">보기</a></td></tr>
+</table>
+
+<h3>3. 글꼴</h3>
+<table>
+  <tr><th>라이선스</th><th>글꼴</th></tr>
+  <tr><td>SIL Open Font License 1.1</td><td>Anton, Archivo Black, Bebas Neue, Montserrat, Poppins, Noto Sans KR, Noto Serif KR, 송명, 나눔명조, 나눔스퀘어라운드, 나눔바른펜, 고운바탕, 함렛, 검은고딕, 도현, 고딕 A1, 주아, Pretendard, Pretendard JP, Paperlogy, LevelUp, Zen Maru Gothic, Dela Gothic One, Mochiy Pop One, M PLUS Rounded 1c</td></tr>
+  <tr><td>Apache 2.0</td><td>Permanent Marker</td></tr>
+  <tr><td>제작사의 무료 글꼴 조건</td><td>에이투지체, 코레일체</td></tr>
+</table>
+
+<h3>4. 예시 사진</h3>
+<p>영상 효과에 들어 있는 사진 4장은 Wikimedia Commons의 퍼블릭 도메인 또는 CC0 자료입니다.</p>
+
+<h3>문의</h3>
+<p>링크가 열리지 않거나 라이선스에 관해 궁금한 점이 있으면 <a href="mailto:vegacompany23@gmail.com">vegacompany23@gmail.com</a>으로 알려 주세요.</p>
+
+</article></div></main>
+
+<footer><div class="wrap">
+  <p class="biz">베가컴퍼니23 · 대표자 박우진 · 사업자등록번호 134-72-00635 · 통신판매업 신고번호: 신고 준비 중<br>
+  주소: 경기도 광주시 새말길 161, 103동 204호 · 전화: 010-5256-2027 · 이메일 <a href="mailto:vegacompany23@gmail.com">vegacompany23@gmail.com</a></p>
+  <span>© 2026 베가컴퍼니23 · ReelStudio</span>
+  <a href="index.html">홈</a>
+  <a href="terms.html">이용약관</a>
+  <a href="refund.html">환불 규정</a>
+  <a href="privacy.html">개인정보 처리방침</a>
+  <a href="licenses.html">오픈소스 고지</a>
+</div></footer>
+</body>
+</html>
