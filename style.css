@@ -23,7 +23,7 @@ h2:first-child{margin-top:0}
 h3{font-size:17px;margin:26px 0 6px;color:var(--navy)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.card b{display:block;color:var(--navy);margin-bottom:4px}
+.card>b{display:block;color:var(--navy);margin-bottom:4px}
 .card span{color:var(--muted);font-size:15px}
 .doc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:36px 40px}
 .doc h1{margin:0 0 6px;color:var(--navy);font-size:30px;letter-spacing:-.4px}
